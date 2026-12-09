@@ -1,13 +1,34 @@
 {
   "title": "Skill Radar",
-  "_comment": "Self-rated, 0-100. DRAFT values: Ebraheem sets the real ones before publishing.",
+  "_comment": "Self-rated, 0-100. Set from shipped work: client agents, RAG and text-to-SQL; Claude Code training; FitPilot and OCTVision.",
   "axes": [
-    { "label": "LLM agents",      "value": 70 },
-    { "label": "Claude Code",     "value": 70 },
-    { "label": "Python",          "value": 70 },
-    { "label": "RAG and evals",   "value": 70 },
-    { "label": "TypeScript",      "value": 70 },
-    { "label": "Vision",          "value": 70 },
-    { "label": "Deployment",      "value": 70 }
+    {
+      "label": "LLM agents",
+      "value": 85
+    },
+    {
+      "label": "Claude Code",
+      "value": 90
+    },
+    {
+      "label": "Python",
+      "value": 85
+    },
+    {
+      "label": "RAG and evals",
+      "value": 80
+    },
+    {
+      "label": "TypeScript",
+      "value": 75
+    },
+    {
+      "label": "Vision",
+      "value": 70
+    },
+    {
+      "label": "Deployment",
+      "value": 75
+    }
   ]
 }
