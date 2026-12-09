@@ -1,0 +1,9 @@
+{
+  "_comment": "Up to four repos, in README order. Stars, forks and language come live from the API. A description here overrides the repo's own (set it on GitHub too).",
+  "projects": [
+    { "repo": "fitpilot-ai", "description": "AI coaching that checks your squat on camera and writes evaluated training plans." },
+    { "repo": "FYP_OCTVision", "description": "Retinal OCT scans sorted with Grad-CAM heatmaps. B.Sc. team project; I led the model." },
+    { "repo": "repo-sentinel", "description": "A Claude Code operator layer: 17 agents, 28 skills and 8 hooks kept out of product history." },
+    { "repo": "friday", "description": "A local voice assistant that runs on your own machine." }
+  ]
+}

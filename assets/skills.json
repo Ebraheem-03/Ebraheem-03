@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "_comment": "Self-rated, 0-100. DRAFT values: Ebraheem sets the real ones before publishing.",
+  "axes": [
+    { "label": "LLM agents",      "value": 70 },
+    { "label": "Claude Code",     "value": 70 },
+    { "label": "Python",          "value": 70 },
+    { "label": "RAG and evals",   "value": 70 },
+    { "label": "TypeScript",      "value": 70 },
+    { "label": "Vision",          "value": 70 },
+    { "label": "Deployment",      "value": 70 }
+  ]
+}

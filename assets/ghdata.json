@@ -1,0 +1,190 @@
+{
+ "user": "Ebraheem-03",
+ "name": "Ebraheem Gillani",
+ "followers": 0,
+ "public_repos": 24,
+ "stars": 0,
+ "languages": {
+  "Jupyter Notebook": 3924165,
+  "TypeScript": 1714621,
+  "Python": 1286232,
+  "JavaScript": 1047497,
+  "CSS": 233128,
+  "HTML": 56323,
+  "Shell": 14345
+ },
+ "repos": {
+  "AddMeProject": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Jupyter Notebook",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "BrandOps": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "Cognition-OS": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "FYP_OCTVision": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Jupyter Notebook",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "Hiring-Probabilistic-Model": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "Masters-Application-Tracking-System": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "agentflow-studio": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "agentic-ecommerce-app": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "ai-research-journal": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "atlas": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "fitpilot-ai": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "friday": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "headstarter-hackathon-new": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "job-pipeline-dashboard": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "motorcycle_app": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "personal-website": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "CSS",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "portfolio": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "TypeScript",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "repo-sentinel": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  },
+  "trace-graph": {
+   "description": "",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": null
+  }
+ },
+ "generated": "preview built from local clones"
+}
