@@ -2,7 +2,7 @@
  "user": "Ebraheem-03",
  "name": "Ebraheem Gillani",
  "followers": 0,
- "public_repos": 26,
+ "public_repos": 27,
  "stars": 0,
  "languages": {
   "Jupyter Notebook": 3924165,
@@ -11,8 +11,8 @@
   "JavaScript": 1122306,
   "CSS": 238635,
   "EJS": 177265,
+  "Shell": 114864,
   "HTML": 108100,
-  "Shell": 90391,
   "SCSS": 64788,
   "Makefile": 4223,
   "Dockerfile": 2549,
@@ -99,7 +99,7 @@
    "language": "Python",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-10T14:50:30Z"
+   "pushed_at": "2026-12-10T15:10:13Z"
   },
   "ebraheem-claude-kits": {
    "description": "Claude Code plugins for long-running agent work",
@@ -145,6 +145,22 @@
    "homepage": "",
    "topics": [],
    "pushed_at": "2025-08-28T13:45:21Z"
+  },
+  "gated-sdlc-loop": {
+   "description": "GitHub template: Claude Code agents take a feature from issue to PRD, ADR and tested code, stopping at three PR-merge gates you can approve from your phone",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "homepage": "",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "github-actions",
+    "sdlc",
+    "template"
+   ],
+   "pushed_at": "2026-12-10T16:15:50Z"
   },
   "headstarter-hackathon": {
    "description": "",
@@ -255,8 +271,8 @@
    "pushed_at": "2024-02-21T12:03:29Z"
   }
  },
- "generated": "2026-12-10 15:08 UTC",
- "contributions": 590,
+ "generated": "2026-12-10 18:32 UTC",
+ "contributions": 593,
  "current_streak": 9,
  "longest_streak": 162,
  "days": [
@@ -1734,7 +1750,7 @@
   ],
   [
    "2026-12-10",
-   3
+   6
   ]
  ]
 }
