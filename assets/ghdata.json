@@ -2,16 +2,16 @@
  "user": "Ebraheem-03",
  "name": "Ebraheem Gillani",
  "followers": 0,
- "public_repos": 27,
+ "public_repos": 28,
  "stars": 0,
  "languages": {
   "Jupyter Notebook": 3924165,
   "TypeScript": 1866058,
-  "Python": 1329347,
-  "JavaScript": 1122306,
+  "Python": 1380113,
+  "JavaScript": 1122351,
   "CSS": 238635,
   "EJS": 177265,
-  "Shell": 114864,
+  "Shell": 163460,
   "HTML": 108100,
   "SCSS": 64788,
   "Makefile": 4223,
@@ -54,7 +54,7 @@
    "language": "",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-09T23:05:28Z"
+   "pushed_at": "2026-12-11T01:06:57Z"
   },
   "atlas": {
    "description": "",
@@ -99,7 +99,7 @@
    "language": "Python",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-10T15:10:13Z"
+   "pushed_at": "2026-12-11T15:44:03Z"
   },
   "ebraheem-claude-kits": {
    "description": "Claude Code plugins for long-running agent work",
@@ -108,7 +108,7 @@
    "language": "Shell",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-10T14:18:14Z"
+   "pushed_at": "2026-12-10T22:03:08Z"
   },
   "FA21-BCS-143_WebDev": {
    "description": "",
@@ -126,7 +126,7 @@
    "language": "TypeScript",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-07T03:24:29Z"
+   "pushed_at": "2026-12-11T02:38:24Z"
   },
   "friday": {
    "description": "Personal AI Agent.",
@@ -144,7 +144,7 @@
    "language": "Jupyter Notebook",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2025-08-28T13:45:21Z"
+   "pushed_at": "2026-12-11T01:27:59Z"
   },
   "gated-sdlc-loop": {
    "description": "GitHub template: Claude Code agents take a feature from issue to PRD, ADR and tested code, stopping at three PR-merge gates you can approve from your phone",
@@ -160,7 +160,7 @@
     "sdlc",
     "template"
    ],
-   "pushed_at": "2026-12-10T16:15:50Z"
+   "pushed_at": "2026-12-10T22:03:30Z"
   },
   "headstarter-hackathon": {
    "description": "",
@@ -215,6 +215,22 @@
    "homepage": "",
    "topics": [],
    "pushed_at": "2025-06-29T09:29:00Z"
+  },
+  "operator-layer": {
+   "description": "GitHub template: keep your Claude Code agents, skills and hooks out of a product repo's history, with a progress ledger and a decision queue you answer from your phone",
+   "stars": 0,
+   "forks": 0,
+   "language": "Shell",
+   "homepage": "",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude-code",
+    "developer-tools",
+    "human-in-the-loop",
+    "template"
+   ],
+   "pushed_at": "2026-12-10T22:03:33Z"
   },
   "personal-website": {
    "description": "",
@@ -271,9 +287,9 @@
    "pushed_at": "2024-02-21T12:03:29Z"
   }
  },
- "generated": "2026-12-10 18:32 UTC",
- "contributions": 593,
- "current_streak": 9,
+ "generated": "2026-12-11 19:48 UTC",
+ "contributions": 622,
+ "current_streak": 10,
  "longest_streak": 162,
  "days": [
   [
@@ -1750,7 +1766,11 @@
   ],
   [
    "2026-12-10",
-   6
+   27
+  ],
+  [
+   "2026-12-11",
+   8
   ]
  ]
 }
