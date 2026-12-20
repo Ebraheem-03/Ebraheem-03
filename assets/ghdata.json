@@ -2,19 +2,19 @@
  "user": "Ebraheem-03",
  "name": "Ebraheem Gillani",
  "followers": 0,
- "public_repos": 28,
+ "public_repos": 29,
  "stars": 0,
  "languages": {
   "Jupyter Notebook": 3924165,
   "TypeScript": 2696494,
-  "Python": 2423460,
-  "JavaScript": 1142163,
-  "CSS": 238635,
+  "Python": 2511725,
+  "JavaScript": 1154338,
+  "CSS": 249109,
   "EJS": 177265,
   "Shell": 164540,
-  "HTML": 108100,
+  "HTML": 112383,
   "SCSS": 64788,
-  "Makefile": 5146,
+  "Makefile": 5333,
   "Dockerfile": 3797,
   "Cypher": 1695,
   "Mako": 580
@@ -54,7 +54,7 @@
    "language": "",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-18T14:41:20Z"
+   "pushed_at": "2026-12-19T13:51:56Z"
   },
   "atlas": {
    "description": "",
@@ -99,7 +99,7 @@
    "language": "Python",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-19T05:41:35Z"
+   "pushed_at": "2026-12-20T05:36:47Z"
   },
   "ebraheem-claude-kits": {
    "description": "Claude Code plugins for long-running agent work",
@@ -109,6 +109,24 @@
    "homepage": "",
    "topics": [],
    "pushed_at": "2026-12-10T22:03:08Z"
+  },
+  "expense-audit-agent": {
+   "description": "Checks each expense line against a written policy and explains every decision, clause by clause. Runs locally.",
+   "stars": 0,
+   "forks": 0,
+   "language": "Python",
+   "homepage": "",
+   "topics": [
+    "compliance",
+    "expense-audit",
+    "fastapi",
+    "llm",
+    "local-first",
+    "ollama",
+    "policy-engine",
+    "python"
+   ],
+   "pushed_at": "2026-12-20T03:35:37Z"
   },
   "FA21-BCS-143_WebDev": {
    "description": "",
@@ -287,39 +305,11 @@
    "pushed_at": "2024-02-21T12:03:29Z"
   }
  },
- "generated": "2026-12-19 09:24 UTC",
- "contributions": 693,
- "current_streak": 17,
+ "generated": "2026-12-20 09:32 UTC",
+ "contributions": 696,
+ "current_streak": 19,
  "longest_streak": 162,
  "days": [
-  [
-   "2025-12-14",
-   4
-  ],
-  [
-   "2025-12-15",
-   0
-  ],
-  [
-   "2025-12-16",
-   0
-  ],
-  [
-   "2025-12-17",
-   0
-  ],
-  [
-   "2025-12-18",
-   0
-  ],
-  [
-   "2025-12-19",
-   0
-  ],
-  [
-   "2025-12-20",
-   0
-  ],
   [
    "2025-12-21",
    0
@@ -1774,7 +1764,11 @@
   ],
   [
    "2026-12-19",
-   0
+   1
+  ],
+  [
+   "2026-12-20",
+   2
   ]
  ]
 }
