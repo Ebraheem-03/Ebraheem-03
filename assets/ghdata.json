@@ -2,7 +2,7 @@
  "user": "Ebraheem-03",
  "name": "Ebraheem Gillani",
  "followers": 0,
- "public_repos": 29,
+ "public_repos": 30,
  "stars": 0,
  "languages": {
   "Jupyter Notebook": 3924165,
@@ -12,7 +12,7 @@
   "CSS": 249109,
   "EJS": 177265,
   "Shell": 164540,
-  "HTML": 112383,
+  "HTML": 113417,
   "SCSS": 64788,
   "Makefile": 5333,
   "Dockerfile": 3797,
@@ -54,7 +54,7 @@
    "language": "",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-20T15:02:27Z"
+   "pushed_at": "2026-12-21T17:35:29Z"
   },
   "atlas": {
    "description": "",
@@ -99,7 +99,7 @@
    "language": "Python",
    "homepage": "",
    "topics": [],
-   "pushed_at": "2026-12-21T06:14:44Z"
+   "pushed_at": "2026-12-22T07:00:04Z"
   },
   "ebraheem-claude-kits": {
    "description": "Claude Code plugins for long-running agent work",
@@ -277,6 +277,15 @@
    "topics": [],
    "pushed_at": "2026-08-05T07:51:03Z"
   },
+  "semester-monitor": {
+   "description": "Live progress page for exam preparation",
+   "stars": 0,
+   "forks": 0,
+   "language": "HTML",
+   "homepage": "",
+   "topics": [],
+   "pushed_at": "2026-12-22T04:14:03Z"
+  },
   "Sentiment-Analysis-Practice-Project": {
    "description": "",
    "stars": 0,
@@ -305,9 +314,9 @@
    "pushed_at": "2024-02-21T12:03:29Z"
   }
  },
- "generated": "2026-12-21 10:51 UTC",
- "contributions": 694,
- "current_streak": 19,
+ "generated": "2026-12-22 10:27 UTC",
+ "contributions": 703,
+ "current_streak": 21,
  "longest_streak": 162,
  "days": [
   [
@@ -1772,7 +1781,11 @@
   ],
   [
    "2026-12-21",
-   0
+   1
+  ],
+  [
+   "2026-12-22",
+   8
   ]
  ]
 }
